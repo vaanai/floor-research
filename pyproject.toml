@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "floor-research"
+version = "0.1.0"
+description = "Research tool: virtual-reserve price-floor rule for PumpSwap pools"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["floor_research"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
